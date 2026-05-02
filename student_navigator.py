@@ -106,4 +106,4 @@ elif mode == "Giang vien":
             st.dataframe(df[['student_id', 'assignment_score', 'midterm_score', 'overall_score', 'grade']])
             
     else:
-        st.info("Vui long upload file CSV.")
+        st.info("Vui long upload file.")
